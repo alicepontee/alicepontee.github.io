@@ -137,20 +137,35 @@ body {
 }
 
 .seminar-item {
-  display: flex;
+  display: grid;
+  grid-template-columns: 150px 180px minmax(0, 1fr);
   align-items: baseline;
   gap: 40px;
   padding: 16px 0;
   border-bottom: 1px solid #e5e5e5;
 }
 
-.seminar-item span:first-child {
-  flex: 0 0 150px;
-  color: #777;
-  font-size: 17px;
+.seminar-abstract {
+  flex: 1;
+  min-width: 0;
 }
 
-.seminar-item span:last-child {
+.seminar-abstract summary {
+  cursor: pointer;
+  color: blue;
+  list-style: none;
+}
+
+.seminar-abstract summary::-webkit-details-marker {
+  display: none;
+}
+
+.seminar-abstract summary:hover {
+  text-decoration: underline;
+}
+
+.seminar-abstract p {
+  margin: 12px 0 0;
   color: #333;
-  font-size: 20px;
+  line-height: 1.65;
 }
